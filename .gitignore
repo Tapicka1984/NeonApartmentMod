@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+*.log
+BepInEx/plugins/NeonApartmentMod/apartment/GameSprites/
+BepInEx/plugins/NeonApartmentMod/saves/
